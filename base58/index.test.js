@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import * as fc from "fast-check";
-import { decode, encode } from "./index.js";
+import { decode, encode } from "../dist/base58/index.js";
 
 // https://tools.ietf.org/id/draft-msporny-base58-01.html
 const stringTestVectors = [

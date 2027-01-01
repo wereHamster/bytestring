@@ -35,5 +35,5 @@ jobs:
       - run: pnpm install
 
       - run: biome ci
-      - run: ./node_modules/.bin/tsc --build tsconfig.json
+      - run: ./node_modules/.bin/tsc
       - run: node --test

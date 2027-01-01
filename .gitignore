@@ -1,8 +1,3 @@
-.direnv/
-node_modules/
-
-tsconfig.tsbuildinfo
-
-*.js
-*.js.map
-*.d.ts
+/.direnv/
+/node_modules/
+/dist/
